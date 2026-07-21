@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.user_account_service.SpringbootProjectForUserAccountServiceApplicationTests
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 20.51 s -- in com.user_account_service.SpringbootProjectForUserAccountServiceApplicationTests
