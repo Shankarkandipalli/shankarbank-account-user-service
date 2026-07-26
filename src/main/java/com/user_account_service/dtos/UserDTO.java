@@ -23,6 +23,7 @@ public class UserDTO {
     private String firstName;
     private String lastName;
     private String email;
+    private String phoneNumber;
     @JsonProperty(access = JsonProperty.Access.WRITE_ONLY)
     private String password;
     private boolean enabled = true;

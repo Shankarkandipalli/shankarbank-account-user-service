@@ -24,6 +24,7 @@ public class User {
     private String email;
     @Column(unique = true)
     private String password;
+    private String phoneNumber;
     private boolean enabled = true;
 
     @ManyToMany(fetch = FetchType.EAGER)
